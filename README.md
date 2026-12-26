@@ -1,4 +1,3 @@
-
 # DeepFER: Facial Emotion Recognition Using Deep Learning
 
 ## Project Overview
@@ -215,3 +214,6 @@ Data Science and Machine Learning Enthusiast
 ## Acknowledgements
 
 This project was developed as an individual deep learning capstone project for academic and educational purposes.
+
+## Evaluation notes
+The notebook identifies duplicate images but does not remove them before the provided train/validation split, and selects the final model using test macro F1. Before reporting an independent final test estimate, deduplicate across splits, select models using validation metrics, and evaluate the locked model on a separate test set.
